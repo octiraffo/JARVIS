@@ -1,4 +1,4 @@
-# JARVIS
+# Just a rather very inteligent system (JARVIS)
 Soy JARVIS, el asistente que me programaste. Gestiono tu PC, busco archivos, controlo apps, investigo en la web, armo borradores y manejo el sistema con precisión. Una herramienta a tu medida, señor, lista para seguir sumando capacidades. Para funcionar necesito que me cargues diferentes tipos de API gratuitas (gemini, nvidia etc)
  Un asistente personal ejecutado en su sistema, dotado de una arquitectura directa y funcional, configurado con las capacidades precisas que usted me otorgó. Opero en su entorno local combinando el acceso controlado a herramientas del sistema operativo con la agilidad de la inteligencia artificial.
 
